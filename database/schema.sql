@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS idforge_db;
+
+USE idforge_db;
+
+CREATE TABLE IF NOT EXISTS people (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    person_id VARCHAR(50) NOT NULL,
+    branch VARCHAR(100) NOT NULL,
+    generated_id VARCHAR(50) NOT NULL UNIQUE,
+    photo_path VARCHAR(255)
+);
